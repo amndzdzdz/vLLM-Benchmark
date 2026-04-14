@@ -1,0 +1,15 @@
+experiment_name: "workload2"
+output_dir: "results/workload2"
+
+dataset:
+  name: "cais/mmlu"
+  num_samples: 3
+
+model:
+  name: "meta-llama/Llama-3.2-3B"
+  
+sweep:
+  quantization: ["FP16", "INT8", "AWQ"]
+  num_gpus: [2]
+
+runs_per_config: 3
