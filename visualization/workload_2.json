@@ -1,0 +1,116 @@
+{
+    "FP16": [
+        {
+            "throughput": 6411.125432455792,
+            "latency_mean": 13.728103774972784,
+            "latency_p50": 13.750798370994744,
+            "latency_p95": 24.23145621205913,
+            "latency_p99": 26.849963913513346,
+            "accuracy": 0.575,
+            "peak_gpu_memory_per_gpu_mb": [
+                7984.125
+            ],
+            "peak_ram_mb": 5651.546875
+        },
+        {
+            "throughput": 6317.343094329113,
+            "latency_mean": 14.04415807396837,
+            "latency_p50": 13.93625004349451,
+            "latency_p95": 24.6548790943707,
+            "latency_p99": 27.361784848158713,
+            "accuracy": 0.574,
+            "peak_gpu_memory_per_gpu_mb": [
+                7984.125
+            ],
+            "peak_ram_mb": 5648.5625
+        },
+        {
+            "throughput": 6197.2776367876595,
+            "latency_mean": 14.058459076683503,
+            "latency_p50": 14.029955838996102,
+            "latency_p95": 24.641775934648468,
+            "latency_p99": 27.390039467520836,
+            "accuracy": 0.561,
+            "peak_gpu_memory_per_gpu_mb": [
+                7984.125
+            ],
+            "peak_ram_mb": 5631.86328125
+        }
+    ],
+    "INT8": [
+        {
+            "throughput": 6612.120406528067,
+            "latency_mean": 14.144424738496308,
+            "latency_p50": 14.088622670504265,
+            "latency_p95": 24.040486733878787,
+            "latency_p99": 24.183324429789792,
+            "accuracy": 0.577,
+            "peak_gpu_memory_per_gpu_mb": [
+                8010.125
+            ],
+            "peak_ram_mb": 5763.58984375
+        },
+        {
+            "throughput": 6619.698635035139,
+            "latency_mean": 14.15635232578378,
+            "latency_p50": 13.978522007993888,
+            "latency_p95": 23.8830306219068,
+            "latency_p99": 24.187859955223104,
+            "accuracy": 0.555,
+            "peak_gpu_memory_per_gpu_mb": [
+                8010.125
+            ],
+            "peak_ram_mb": 5760.27734375
+        },
+        {
+            "throughput": 6587.750391339399,
+            "latency_mean": 14.1805175783656,
+            "latency_p50": 14.034421255011694,
+            "latency_p95": 23.983737709152045,
+            "latency_p99": 24.27612078860955,
+            "accuracy": 0.559,
+            "peak_gpu_memory_per_gpu_mb": [
+                8010.125
+            ],
+            "peak_ram_mb": 5765.35546875
+        }
+    ],
+    "INT4": [
+        {
+            "throughput": 7626.489840736669,
+            "latency_mean": 11.955664496044221,
+            "latency_p50": 11.787623299009283,
+            "latency_p95": 20.18175977205536,
+            "latency_p99": 22.655988608476765,
+            "accuracy": 0.548,
+            "peak_gpu_memory_per_gpu_mb": [
+                8038.125
+            ],
+            "peak_ram_mb": 5774.59375
+        },
+        {
+            "throughput": 7653.002200688615,
+            "latency_mean": 11.704510584532574,
+            "latency_p50": 11.687257051002234,
+            "latency_p95": 20.11794535628578,
+            "latency_p99": 22.632180651078233,
+            "accuracy": 0.555,
+            "peak_gpu_memory_per_gpu_mb": [
+                8038.125
+            ],
+            "peak_ram_mb": 5740.8046875
+        },
+        {
+            "throughput": 7690.956552787879,
+            "latency_mean": 11.810638834940358,
+            "latency_p50": 11.70172897449811,
+            "latency_p95": 20.050514468329492,
+            "latency_p99": 22.563403906987514,
+            "accuracy": 0.558,
+            "peak_gpu_memory_per_gpu_mb": [
+                8038.125
+            ],
+            "peak_ram_mb": 5952.98828125
+        }
+    ]
+}
